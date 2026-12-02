@@ -13,3 +13,7 @@ The app downloads the `lists-latest` release over HTTPS and verifies the signatu
 There is no application source code here. The signing private key is **not** stored in this repository.
 
 Default fetch URL: <https://github.com/SuperfastSimon/SentinelCore-lists/releases/download/lists-latest/manifest.json>
+
+## License
+
+Licensed under GPL-3.0-or-later; see LICENSE.
